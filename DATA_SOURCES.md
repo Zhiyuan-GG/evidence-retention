@@ -16,19 +16,15 @@ Pradeep Dasigi, Kyle Lo, Iz Beltagy, Arman Cohan, Noah A. Smith and Matt Gardner
 
 The verified-text processing matches annotated evidence to records in the source version. The retained numerical products include per-case comparisons, proposal ordinals, scores, counts and measured byte costs. No underlying article bodies or verbatim evidence snippets are redistributed. The original papers may have separate terms. The dataset license cannot grant rights in third-party works beyond those held by the licensor.
 
-### Natural Questions (NQ)
 
-Tom Kwiatkowski and coauthors (2019). [Natural Questions, a Benchmark for Question Answering Research](https://aclanthology.org/Q19-1026/). Google Research, [dataset download and terms](https://ai.google.com/research/NaturalQuestions/download), Creative Commons Share-Alike 3.0 as stated by the provider ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)).
+## Catalog identity
+SQuAD 2.0 training file, exposed title projection. QASPER training v0.3, exposed 200-source scope. Input SHA-256 and the mapped Full identity are recorded in 04_COST/*.source. These arrays permit linkage to public sources. Access to annotations, retention of underlying text and redistribution of derivatives require separate rights review. Code licensing does not override those terms. The external aggregate receipt concerns the PostgreSQL 17 manual (https://www.postgresql.org/docs/17/). No manual body or link map is included. Historical results linked in HISTORY.md are subject to their own source notices.
 
-The study groups benchmark snapshots into article families, evaluates long-answer evidence and reports derived statistics. The NQ800 records include numerical mask identifiers, affected family indices, ordered audit results and price summaries. The package omits Wikipedia article text, queries, long answers and annotation packets. The license for Google's software repository is separate from the dataset terms. Attribution and share-alike conditions continue to apply to covered adaptations of the source material.
 
-## Interpreting files
+### ConditionalQA
 
-- The folders named WP_B_CONTRACT and WP_C_PHYSICAL include numerical comparisons on SQuAD and QASPER. The nested PRESUBMISSION, HISTORICAL and WP_C_OPERATIONS folders also include NQ results. Use the catalog, case, method and run labels to distinguish sources in mixed files.
-- The historical SQuAD example retains the numerical witness position reported in the paper and the evidence needed by the verifier. Unused row locators were removed in version 1.0.1. The source receipt is identified by digest in RELEASE.json.
-- WP_A_CONTRACT_PROOF and the controlled synthetic risk scenarios use constructed finite inputs. The synthetic scenarios are separate from the corpus-based measurements.
-- Role numbers, ordinal sets and digests are research identifiers. A person who already possesses the source data may be able to match entries. They do not establish anonymity.
+Sun et al., [ConditionalQA](https://aclanthology.org/2022.acl-long.253/), ACL 2022. [Project page](https://haitian-sun.github.io/conditionalqa/), [source](https://github.com/haitian-sun/ConditionalQA). CC BY-SA 4.0 as indicated on the project site. Respect NLP research restrictions and underlying source terms. No legal advice. The transformation groups answer entries with nonempty condition IDs by URL and requires all cited records. Only numerical summaries, keys and digests accompany reconstruction code. No grant for original text, submissions or data annotations.
 
-The licenses and attribution requirements of upstream sources remain in force for covered material. Any protected adaptation of SQuAD or NQ in this distribution is provided under its corresponding share-alike license above. This notice does not claim exclusive rights in facts, imply endorsement or confer rights in undistributed material. Original numerical outputs do not acquire a software license merely because they accompany code.
+### Natural Questions
 
-Python, NumPy and SciPy are installed separately. Optional figure rendering uses Matplotlib. These packages retain their own licenses. Their distributions are not included here.
+Kwiatkowski et al., [Natural Questions](https://github.com/google-research-datasets/natural-questions), TACL 2019. The historical price analysis uses derived numerical masks, vote-based eligibility, binary severities and roster orders. It groups related snapshots and weights families equally. Review the [provider terms](https://ai.google.com/research/NaturalQuestions) and underlying Wikipedia attribution requirements separately. No full text, source queries or complete annotations are distributed. Repository software terms alone do not grant data rights.

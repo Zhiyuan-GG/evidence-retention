@@ -1,66 +1,54 @@
 # Risk-Calibrated Retention for Persistent Evidence Services
 
-Numerical reproducibility package · Version 1.0.1
+A replica can reproduce every ordinary read and still omit a passage needed to verify a previous answer. This repository lets you check how a publisher can use one random audit to select a smaller SQLite replica under limits on mean and severe evidence loss.
 
-The package includes analysis code, derived numerical inputs, exact test cases and recorded measurements. The full command recomputes the registered numerical checks and two manuscript tables. It needs no GPU, credentials, network access after dependency installation or external dataset downloads.
+**[Download the v1.2.0 numerical artifact](https://github.com/Zhiyuan-GG/evidence-retention/releases/download/v1.2.0/EvidenceRetention_Artifact.zip)** (100.2 MiB) · [SHA-256](https://github.com/Zhiyuan-GG/evidence-retention/releases/download/v1.2.0/EvidenceRetention_Artifact.zip.sha256) · [All release files](https://github.com/Zhiyuan-GG/evidence-retention/releases/tag/v1.2.0)
 
-## Download the numerical artifact
+The named ZIP contains the implementation, records, numerical inputs and proofs. GitHub's automatic source archives contain the repository files only. The numerical archive retains its original build wording to preserve its exact bytes. The release tag and detached checksum identify the published version.
 
-**[Download EvidenceRetention_Artifact_v1.0.1.zip](https://github.com/Zhiyuan-GG/evidence-retention/releases/download/v1.0.1/EvidenceRetention_Artifact_v1.0.1.zip)** (42.2 MiB) · [Versioned release](https://github.com/Zhiyuan-GG/evidence-retention/releases/tag/v1.0.1)
+## Reproduce the paper tables
 
-Use the named ZIP under **Assets**. GitHub also generates source archives of this landing page. Only the attached numerical package includes the programs and inputs needed for verification.
-
-SHA-256 for the release attachment
-
-```text
-ef76e384394185273aa35ee006c96f01db10375f0f76576d829780e3d1753e25
-```
-
-## Run from a clean directory
-
-Use 64-bit Python 3.12 on Linux. Keep the ZIP next to the extracted directory. Create the virtual environment and write all results **outside** that directory. The verifier compares every extracted file with the manifest, including nested archives. Extra files, editor backups, or text conversions can cause a failure.
+Use 64-bit CPython 3.12 with assertions enabled. Download the ZIP and checksum to an empty directory. The commands below use the standard library and run offline. Keep outputs outside the extracted tree.
 
 ```sh
-unzip EvidenceRetention_Artifact_v1.0.1.zip -d retention
-python3.12 -m venv .venv
-.venv/bin/python -m pip install -r retention/requirements.txt
-.venv/bin/python -I -B -X utf8 retention/run.py --archive EvidenceRetention_Artifact_v1.0.1.zip
+sha256sum -c EvidenceRetention_Artifact.zip.sha256
+python -m zipfile -e EvidenceRetention_Artifact.zip retention
+cd retention
+python -I -B -X utf8 replay.py verify
+python -I -B -X utf8 example.py --decimal
+python -I -B -X utf8 tables.py ../tables
 ```
 
-With the dependencies installed, the last line runs the whole numerical suite. To use a different name for the results, append `--out new-directory`. The path must be unused. To verify an extracted copy without the original ZIP, omit `--archive`. This skips the comparison against the outer ZIP. Inner archive checks still run.
+Expect 368 verified files and 16 regenerated CSVs. On Windows, use `Get-FileHash .\EvidenceRetention_Artifact.zip -Algorithm SHA256` and compare the result with the checksum file. The expected SHA-256 is `c9635f98987b438a14f47dc04ef8526851dc62af7738d32e7392547929ffc381`.
 
-For a short test using only the Python standard library, run the following command after extraction.
+| Question | Where to look |
+| --- | --- |
+| What allows reuse of one audit after proposing new masks? | [Derivations](Proofs.pdf), `example.py --decimal` and `PROTOCOL.json` |
+| Which policies satisfy both risk limits? | `policies.csv`, `pairs.csv`, `gaps.csv` and `harm.csv` in the regenerated tables |
+| How many builds are necessary to certify the selected copy? | `measured.csv`, `pricing.csv` and `times.csv` for the recorded comparisons, plus the [selection replay](SELECTION.md) |
+| What can be checked without licensed text? | [Result index](PAPER.tsv), [coverage](COVERAGE.tsv), [commands](RUN.md) and [source reconstruction](NATIVE.md) |
+
+## Check selection independently
+
+[Download SelectionAnalysis.zip](https://github.com/Zhiyuan-GG/evidence-retention/releases/download/v1.2.0/SelectionAnalysis.zip) · [SHA-256](https://github.com/Zhiyuan-GG/evidence-retention/releases/download/v1.2.0/SelectionAnalysis.zip.sha256) · [Script](replay_selection.py) · [Methods and expected outputs](SELECTION.md)
+
+From the directory containing both ZIPs, run the following commands.
 
 ```sh
-python3.12 -I -B -X utf8 retention/run.py --quick
+sha256sum -c SelectionAnalysis.zip.sha256
+python -m zipfile -e SelectionAnalysis.zip analysis
+python -I -B -X utf8 analysis/replay_selection.py EvidenceRetention_Artifact.zip replay-output
 ```
 
-The short test checks the outer manifest, exact contract examples and the threshold table derived from the supplied summary. It writes to `retention-quick/`. Only the full command reruns the underlying numerical workflows.
+The companion checks five CSVs against reference digests. It reconstructs structural qualification, safe menu minima and the effects of alternative page bounds from archived inputs. It takes the fixed-path statistical decisions as given. The 128-order replay reuses the same catalogs as the main study. Only eight paired half-catalog orders per setting have measured execution traces for these comparisons.
 
-## Interpret the results
+## Interpreting the comparisons
 
-A successful full run exits with status zero and creates `retention-results/CURRENT_PAPER_CHECK.json`. Look for `status` equal to `PASS`, 23 entries in `uplift_claims`, and 10 checks with 213 assertions in `inherited_closure`. The assertions cover selected numerical statements. They do not measure statistical independence or establish all claims of the paper. The machine, versions, elapsed time and command logs are recorded locally. Timing varies by machine. For failures, read the log for the failing step, correct the cause, then retry with a fresh output directory.
+At a 16 KiB read limit, expanding the four fixed paths reduced mean file size by 79,200 bytes on QASPER. Of this reduction, 50,432 bytes came from improving the best safe price available in the original menu. On SQuAD the expansion saved 3,648 bytes on average, while a single fixed salience order used 17,984 fewer bytes than the expansion. Aggregate risk control allows concentrated loss. The [selection notes](SELECTION.md) report the affected families and the separate ConditionalQA result.
 
-| Paper result | File under retention-results/ | What to inspect |
-| --- | --- | --- |
-| Structural budgets | WP_A_CONTRACT_PROOF/contract-proof.json | Exact cases and the worked example. The severe budget changes from 3/4 to −1/4. |
-| Contract sensitivity | WP_B_CONTRACT/report.json and uplift_threshold_rows.tex | The report checks the paired decisions. The generated rows give means in decimal kB for the three severe limits. |
-| Matched proposals | closure-check/WP_A_ATTRIBUTION/paired.csv and closure-check/closure_attribution_rows.tex | 96 SQuAD and 72 QASPER pairs. The four columns are separate comparisons. |
-| Fixed-mask codec sensitivity | WP_C_PHYSICAL/recipe_recount.json | Six workpoints with held masks and recorded physical prices. |
-| Risk calculations and prior measurements | closure-check/CURRENT_PAPER_CHECK.json | The step log links the exact synthetic checks, Monte Carlo trials and historical checks. |
+Replaying a trace checks recorded choices and measurements. Rebuilding original files requires separately obtained inputs. Replaying elapsed times cannot establish performance on another host. The MIT [code license](LICENSE-CODE) covers original project software. See [data sources and terms](DATA_SOURCES.md) for attribution and restrictions on numerical derivatives. The archive contains a separate NOTICE describing scope and AI assistance.
 
-For example, at the default severe limit of 0.05, the Fusion savings in the contract sensitivity table are 557.6 kB for SQuAD and 75.7 kB for QASPER. In the separate matched comparison, the Guide column gives 15.4 and 0.4 kB respectively. The two tables use different comparisons.
+## Versions
 
-## Scope and access
-
-The original physical runs built and read SQLite copies. This package checks recorded sizes, identities and comparisons. The field `native_catalogs_rebuilt` is false by design. The full command does not run a fresh native build, regenerate the original annotations, or repeat historical hardware timings. Rebuilding from sources requires the corresponding versioned text snapshots, annotation packets, witness maps, build recipes and authorized environment. The package omits the underlying text, private witness packets, protected cohorts and SQLite databases. The script entry point above is self-contained for the numerical checks. Some historical scripts describe the original data collection and require those additional inputs.
-
-The paper describes the underlying datasets and evaluation protocols. Dataset references include [SQuAD 2.0](https://rajpurkar.github.io/SQuAD-explorer/) (Rajpurkar et al., 2018), [QASPER](https://aclanthology.org/2021.naacl-main.365/) (Dasigi et al., 2021), and [Natural Questions](https://aclanthology.org/Q19-1026/) (Kwiatkowski et al., 2019). Consult the corresponding providers for source data and terms. No rights in third-party source corpora are granted by this package.
-
-## File integrity and provenance
-
-`SHA256_MANIFEST.json` lists every other file in the extracted artifact. `RELEASE.json` records the source package digests and packaging changes. The internal labels Uplift, Closure and P30 identify successive sets of checks. The verifier opens their archives automatically. All CSV data, recorded resource counters and numerical checks are preserved. The witness example contains only the original numerical fields and snapshot digests used by its checker. The legacy slide checks and pre-rendered diagrams are excluded. An internal ranking function has a descriptive name and three private filenames have stable aliases in the historical inventory. The digests of those external files remain unchanged. Earlier regression reports describe earlier package versions. Use the manifests and registries bundled here to verify this distribution.
-
-## License scope
-
-The MIT license in [LICENSE-CODE](LICENSE-CODE) applies only to original project Python source files in this package, including those in the nested archives. Data, measurement records, manuscript tables, third-party material and other files are outside that code grant. See [DATA_SOURCES.md](DATA_SOURCES.md) for dataset attribution, transformations and applicable source terms.
+- [v1.2.0](https://github.com/Zhiyuan-GG/evidence-retention/releases/tag/v1.2.0) covers reader limits, risk certification, design controls, SQLite pricing, the sealed ConditionalQA example and the independent selection replay.
+- [v1.0.1](https://github.com/Zhiyuan-GG/evidence-retention/releases/tag/v1.0.1) preserves the earlier portfolio, audit and goal-sweep analyses. Its [original instructions](https://github.com/Zhiyuan-GG/evidence-retention/blob/v1.0.1/README.md) and [numerical ZIP](https://github.com/Zhiyuan-GG/evidence-retention/releases/download/v1.0.1/EvidenceRetention_Artifact_v1.0.1.zip) remain versioned separately.
