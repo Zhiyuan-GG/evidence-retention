@@ -1,0 +1,142 @@
+{
+  "beyond_core": 3692,
+  "beyond_core_if_papers_with_any_exclusion_are_protected": 2094,
+  "catalog_papers": 200,
+  "core_misses_verified": 128,
+  "empty_or_blank": {
+    "beyond_core_in_these_papers": 448,
+    "papers": 18,
+    "papers_without_verified": 5,
+    "requests": 23
+  },
+  "excluded": {
+    "beyond_core_in_these_papers": 1598,
+    "papers": 87,
+    "papers_without_verified": 18,
+    "requests": 119
+  },
+  "float": {
+    "beyond_core_in_these_papers": 641,
+    "papers": 48,
+    "papers_without_verified": 11,
+    "requests": 63
+  },
+  "outside": {
+    "beyond_core_in_these_papers": 1085,
+    "papers": 62,
+    "papers_without_verified": 15,
+    "requests": 86
+  },
+  "positive": {
+    "beyond_core_in_these_papers": 3568,
+    "papers": 192,
+    "papers_without_verified": 18,
+    "requests": 525
+  },
+  "projectable": {
+    "all_projectable_alternatives_multipart": 141,
+    "beyond_core_in_these_papers": 3399,
+    "papers": 178,
+    "papers_without_verified": 4,
+    "requests": 439
+  },
+  "read_limit_KiB": 16,
+  "repricing": {
+    "builds": 535,
+    "distinct_originals_including_full": 136,
+    "full_bytes": 1933312,
+    "length_only_checks": 534,
+    "pairs": 128,
+    "policy_order": [
+      "Path-4",
+      "Path-4+3"
+    ],
+    "scenarios": {
+      "original": {
+        "cheaper": 128,
+        "larger": 0,
+        "max_gap_bytes": 106496,
+        "mean_gap_bytes": 79200.0,
+        "mean_records_deleted": [
+          871.484375,
+          1433.890625
+        ],
+        "means_bytes": [
+          1806432.0,
+          1727232.0
+        ],
+        "min_gap_bytes": 40960,
+        "papers_restored": 0,
+        "tied": 0
+      },
+      "outside_only": {
+        "cheaper": 128,
+        "larger": 0,
+        "max_gap_bytes": 98304,
+        "mean_gap_bytes": 64640.0,
+        "mean_records_deleted": [
+          564.484375,
+          1006.0625
+        ],
+        "means_bytes": [
+          1851488.0,
+          1786848.0
+        ],
+        "min_gap_bytes": 28672,
+        "papers_restored": 62,
+        "tied": 0
+      },
+      "union": {
+        "cheaper": 128,
+        "larger": 0,
+        "max_gap_bytes": 94208,
+        "mean_gap_bytes": 60000.0,
+        "mean_records_deleted": [
+          351.921875,
+          734.4453125
+        ],
+        "means_bytes": [
+          1882880.0,
+          1822880.0
+        ],
+        "min_gap_bytes": 28672,
+        "papers_restored": 87,
+        "tied": 0
+      },
+      "unresolved_only": {
+        "cheaper": 128,
+        "larger": 0,
+        "max_gap_bytes": 106496,
+        "mean_gap_bytes": 72608.0,
+        "mean_records_deleted": [
+          658.921875,
+          1139.140625
+        ],
+        "means_bytes": [
+          1837824.0,
+          1765216.0
+        ],
+        "min_gap_bytes": 40960,
+        "papers_restored": 28,
+        "tied": 0
+      }
+    },
+    "sqlite": "3.53.1",
+    "zlib": "1.3.1"
+  },
+  "train_sha256": "9458bfe76074a8fa8d1685af02bcc73537aa6d338ad20591dfaff1946bc88bf4",
+  "unresolved": {
+    "all_projectable_alternatives_multipart": 25,
+    "beyond_core_in_these_papers": 560,
+    "papers": 28,
+    "papers_without_verified": 4,
+    "requests": 33
+  },
+  "verified": {
+    "all_projectable_alternatives_multipart": 116,
+    "beyond_core_in_these_papers": 3372,
+    "papers": 174,
+    "papers_without_verified": 0,
+    "requests": 406
+  }
+}

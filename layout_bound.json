@@ -1,0 +1,564 @@
+{
+  "sqlite": "3.53.1",
+  "source_id": "2026-05-05 10:34:17 c88b22011a54b4f6fbd149e9f8e4de77658ce58143a1af0e3785e4e6475127e9",
+  "results": [
+    {
+      "schema": "SQuAD",
+      "rows": 127,
+      "payload": 4060,
+      "plan": "Ordered",
+      "lower": 9,
+      "actual": 9,
+      "overflow": 0
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 127,
+      "payload": 4061,
+      "plan": "Ordered",
+      "lower": 9,
+      "actual": 9,
+      "overflow": 0
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 127,
+      "payload": 4062,
+      "plan": "Ordered",
+      "lower": 10,
+      "actual": 10,
+      "overflow": 3
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 127,
+      "payload": 8153,
+      "plan": "Ordered",
+      "lower": 12,
+      "actual": 12,
+      "overflow": 3
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 127,
+      "payload": 8154,
+      "plan": "Ordered",
+      "lower": 13,
+      "actual": 13,
+      "overflow": 6
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 128,
+      "payload": 4060,
+      "plan": "Ordered",
+      "lower": 9,
+      "actual": 9,
+      "overflow": 0
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 128,
+      "payload": 4061,
+      "plan": "Ordered",
+      "lower": 9,
+      "actual": 9,
+      "overflow": 0
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 128,
+      "payload": 4062,
+      "plan": "Ordered",
+      "lower": 10,
+      "actual": 10,
+      "overflow": 3
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 128,
+      "payload": 8153,
+      "plan": "Ordered",
+      "lower": 12,
+      "actual": 12,
+      "overflow": 3
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 128,
+      "payload": 8154,
+      "plan": "Ordered",
+      "lower": 13,
+      "actual": 13,
+      "overflow": 6
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 129,
+      "payload": 4060,
+      "plan": "Ordered",
+      "lower": 9,
+      "actual": 9,
+      "overflow": 0
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 129,
+      "payload": 4061,
+      "plan": "Ordered",
+      "lower": 9,
+      "actual": 9,
+      "overflow": 0
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 129,
+      "payload": 4062,
+      "plan": "Ordered",
+      "lower": 10,
+      "actual": 10,
+      "overflow": 3
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 129,
+      "payload": 8153,
+      "plan": "Ordered",
+      "lower": 12,
+      "actual": 12,
+      "overflow": 3
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 129,
+      "payload": 8154,
+      "plan": "Ordered",
+      "lower": 13,
+      "actual": 13,
+      "overflow": 6
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16383,
+      "payload": 4060,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 0
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16383,
+      "payload": 4061,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 0
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16383,
+      "payload": 4062,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 3
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16383,
+      "payload": 8153,
+      "plan": "Ordered",
+      "lower": 188,
+      "actual": 188,
+      "overflow": 3
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16383,
+      "payload": 8154,
+      "plan": "Ordered",
+      "lower": 188,
+      "actual": 188,
+      "overflow": 6
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16384,
+      "payload": 4060,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 0
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16384,
+      "payload": 4061,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 0
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16384,
+      "payload": 4062,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 3
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16384,
+      "payload": 8153,
+      "plan": "Ordered",
+      "lower": 188,
+      "actual": 188,
+      "overflow": 3
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16384,
+      "payload": 8154,
+      "plan": "Ordered",
+      "lower": 188,
+      "actual": 188,
+      "overflow": 6
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16385,
+      "payload": 4060,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 0
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16385,
+      "payload": 4061,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 0
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16385,
+      "payload": 4062,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 3
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16385,
+      "payload": 8153,
+      "plan": "Ordered",
+      "lower": 188,
+      "actual": 188,
+      "overflow": 3
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 16385,
+      "payload": 8154,
+      "plan": "Ordered",
+      "lower": 188,
+      "actual": 188,
+      "overflow": 6
+    },
+    {
+      "schema": "SQuAD",
+      "rows": 129,
+      "payload": 4062,
+      "plan": "Capacity",
+      "lower": 10,
+      "actual": 10,
+      "overflow": 3
+    },
+    {
+      "schema": "QASPER",
+      "rows": 127,
+      "payload": 4060,
+      "plan": "Ordered",
+      "lower": 9,
+      "actual": 9,
+      "overflow": 0
+    },
+    {
+      "schema": "QASPER",
+      "rows": 127,
+      "payload": 4061,
+      "plan": "Ordered",
+      "lower": 9,
+      "actual": 9,
+      "overflow": 0
+    },
+    {
+      "schema": "QASPER",
+      "rows": 127,
+      "payload": 4062,
+      "plan": "Ordered",
+      "lower": 10,
+      "actual": 10,
+      "overflow": 3
+    },
+    {
+      "schema": "QASPER",
+      "rows": 127,
+      "payload": 8153,
+      "plan": "Ordered",
+      "lower": 12,
+      "actual": 12,
+      "overflow": 3
+    },
+    {
+      "schema": "QASPER",
+      "rows": 127,
+      "payload": 8154,
+      "plan": "Ordered",
+      "lower": 13,
+      "actual": 13,
+      "overflow": 6
+    },
+    {
+      "schema": "QASPER",
+      "rows": 128,
+      "payload": 4060,
+      "plan": "Ordered",
+      "lower": 9,
+      "actual": 9,
+      "overflow": 0
+    },
+    {
+      "schema": "QASPER",
+      "rows": 128,
+      "payload": 4061,
+      "plan": "Ordered",
+      "lower": 9,
+      "actual": 9,
+      "overflow": 0
+    },
+    {
+      "schema": "QASPER",
+      "rows": 128,
+      "payload": 4062,
+      "plan": "Ordered",
+      "lower": 10,
+      "actual": 10,
+      "overflow": 3
+    },
+    {
+      "schema": "QASPER",
+      "rows": 128,
+      "payload": 8153,
+      "plan": "Ordered",
+      "lower": 12,
+      "actual": 12,
+      "overflow": 3
+    },
+    {
+      "schema": "QASPER",
+      "rows": 128,
+      "payload": 8154,
+      "plan": "Ordered",
+      "lower": 13,
+      "actual": 13,
+      "overflow": 6
+    },
+    {
+      "schema": "QASPER",
+      "rows": 129,
+      "payload": 4060,
+      "plan": "Ordered",
+      "lower": 9,
+      "actual": 9,
+      "overflow": 0
+    },
+    {
+      "schema": "QASPER",
+      "rows": 129,
+      "payload": 4061,
+      "plan": "Ordered",
+      "lower": 9,
+      "actual": 9,
+      "overflow": 0
+    },
+    {
+      "schema": "QASPER",
+      "rows": 129,
+      "payload": 4062,
+      "plan": "Ordered",
+      "lower": 10,
+      "actual": 10,
+      "overflow": 3
+    },
+    {
+      "schema": "QASPER",
+      "rows": 129,
+      "payload": 8153,
+      "plan": "Ordered",
+      "lower": 12,
+      "actual": 12,
+      "overflow": 3
+    },
+    {
+      "schema": "QASPER",
+      "rows": 129,
+      "payload": 8154,
+      "plan": "Ordered",
+      "lower": 13,
+      "actual": 13,
+      "overflow": 6
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16383,
+      "payload": 4060,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 0
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16383,
+      "payload": 4061,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 0
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16383,
+      "payload": 4062,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 3
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16383,
+      "payload": 8153,
+      "plan": "Ordered",
+      "lower": 188,
+      "actual": 188,
+      "overflow": 3
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16383,
+      "payload": 8154,
+      "plan": "Ordered",
+      "lower": 188,
+      "actual": 188,
+      "overflow": 6
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16384,
+      "payload": 4060,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 0
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16384,
+      "payload": 4061,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 0
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16384,
+      "payload": 4062,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 3
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16384,
+      "payload": 8153,
+      "plan": "Ordered",
+      "lower": 188,
+      "actual": 188,
+      "overflow": 3
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16384,
+      "payload": 8154,
+      "plan": "Ordered",
+      "lower": 188,
+      "actual": 188,
+      "overflow": 6
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16385,
+      "payload": 4060,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 0
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16385,
+      "payload": 4061,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 0
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16385,
+      "payload": 4062,
+      "plan": "Ordered",
+      "lower": 185,
+      "actual": 185,
+      "overflow": 3
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16385,
+      "payload": 8153,
+      "plan": "Ordered",
+      "lower": 188,
+      "actual": 188,
+      "overflow": 3
+    },
+    {
+      "schema": "QASPER",
+      "rows": 16385,
+      "payload": 8154,
+      "plan": "Ordered",
+      "lower": 188,
+      "actual": 188,
+      "overflow": 6
+    },
+    {
+      "schema": "QASPER",
+      "rows": 129,
+      "payload": 4062,
+      "plan": "Capacity",
+      "lower": 10,
+      "actual": 10,
+      "overflow": 3
+    }
+  ]
+}

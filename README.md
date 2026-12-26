@@ -42,6 +42,17 @@ python -I -B -X utf8 analysis/replay_selection.py EvidenceRetention_Artifact.zip
 
 The companion checks five CSVs against reference digests. It reconstructs structural qualification, safe menu minima and the effects of alternative page bounds from archived inputs. It takes the fixed-path statistical decisions as given. The 128-order replay reuses the same catalogs as the main study. Only eight paired half-catalog orders per setting have measured execution traces for these comparisons.
 
+## Check QASPER exclusions and SQLite page bounds
+
+These checks use the unchanged v1.2.0 numerical artifact. The scripts and reference outputs are in this repository. See the [reproduction guide](DIAGNOSTICS.md) for input hashes, the SQLite build and commands to compare both JSON files.
+
+| Question | Script and reference result | What to expect |
+| --- | --- | --- |
+| How sensitive are file sizes to excluded QASPER requests? | [Python](qasper_scope.py) · [JSON](qasper_scope.json) | With the original decisions fixed, restoring projected text in all 87 affected papers reduces the mean saving from 79,200 to 60,000 bytes. Path-4+3 still uses less space than Path-4 in all 128 pairs. |
+| Does the page bound hold at rowid and overflow boundaries? | [Python](layout_bound.py) · [JSON](layout_bound.json) | All 60 Ordered bounds hold. Two reversed insertion schedules select Capacity before construction. |
+
+The SQLite test uses synthetic rows. Rebuilding QASPER files also requires the v0.3 training data. Only 406 of 525 positive requests enter the risk calculation. The restoration check measures file size and leaves the other 119 requests outside the guarantee.
+
 ## Interpreting the comparisons
 
 At a 16 KiB read limit, expanding the four fixed paths reduced mean file size by 79,200 bytes on QASPER. Of this reduction, 50,432 bytes came from improving the best safe price available in the original menu. On SQuAD the expansion saved 3,648 bytes on average, while a single fixed salience order used 17,984 fewer bytes than the expansion. Aggregate risk control allows concentrated loss. The [selection notes](SELECTION.md) report the affected families and the separate ConditionalQA result.
@@ -50,5 +61,6 @@ Replaying a trace checks recorded choices and measurements. Rebuilding original 
 
 ## Versions
 
+- The [additional diagnostics](DIAGNOSTICS.md) are distributed separately from the tagged archives. Record the repository commit alongside v1.2.0 when citing these checks.
 - [v1.2.0](https://github.com/Zhiyuan-GG/evidence-retention/releases/tag/v1.2.0) covers reader limits, risk certification, design controls, SQLite pricing, the sealed ConditionalQA example and the independent selection replay.
 - [v1.0.1](https://github.com/Zhiyuan-GG/evidence-retention/releases/tag/v1.0.1) preserves the earlier portfolio, audit and goal-sweep analyses. Its [original instructions](https://github.com/Zhiyuan-GG/evidence-retention/blob/v1.0.1/README.md) and [numerical ZIP](https://github.com/Zhiyuan-GG/evidence-retention/releases/download/v1.0.1/EvidenceRetention_Artifact_v1.0.1.zip) remain versioned separately.
