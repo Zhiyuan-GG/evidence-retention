@@ -1,0 +1,3 @@
+catalog,audited_families,B0_bytes,B1_bytes,O0_bytes,O1_bytes,gap_reduction_bytes,lower_safe_minimum_bytes,total_saving_bytes
+SQuAD,214,5023680,5020032,4886528,4886528,3648,0,3648
+QASPER,100,1806432,1727232,1777664,1727232,28768,50432,79200

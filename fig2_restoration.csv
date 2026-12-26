@@ -1,0 +1,5 @@
+scenario,papers_restored,Path_4_mean_bytes,Path_4_plus3_mean_bytes,mean_saved_bytes,minimum_saved_bytes
+original,0,1806432,1727232,79200,40960
+outside_only,62,1851488,1786848,64640,28672
+unresolved_only,28,1837824,1765216,72608,40960
+union,87,1882880,1822880,60000,28672
